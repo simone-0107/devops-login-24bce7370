@@ -1,31 +1,58 @@
-body { 
-font-family: Arial, sans-serif; background: #eef1f8; 
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eef1f8;
 }
-.card { 
-width: 320px; 
-margin: 80px auto; 
-padding: 24px; 
-background: #fff;
-border-radius: 8px; 
-box-shadow: 0 2px 8px rgba(0,0,0,0.15); 
+
+.card {
+    width: 320px;
+    margin: 80px auto;
+    padding: 24px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
 }
-h2 { 
-color: #2b2f8f; 
-text-align: center; 
+
+h2 {
+    color: black;
+    text-align: center;
 }
-input, button { 
-width: 100%; 
-padding: 10px; 
-margin: 6px 0; 
-box-sizing: border-box;
+
+input, button {
+    width: 100%;
+    padding: 10px;
+    margin: 6px 0;
+    box-sizing: border-box;
 }
-button { 
-background: #2b2f8f; 
-color: #fff; 
-border: none; 
-cursor: pointer; 
+
+/* Login button */
+.login-btn {
+    background: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: background 0.3s;
 }
-a { 
-color: #2b2f8f; 
-margin-right: 12px; 
+
+/* Green when hovering */
+.login-btn:hover {
+    background: green;
+}
+
+/* Create Account button */
+.create-btn {
+    background: white;
+    color: black;
+    border: 1px solid black;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.create-btn:hover {
+    background: #e6e6e6;
+}
+
+a {
+    color: black;
+    margin-right: 12px;
 }
