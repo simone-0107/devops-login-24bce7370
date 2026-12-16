@@ -39,19 +39,6 @@ input, button {
     background: green;
 }
 
-/* Create Account button */
-.create-btn {
-    background: white;
-    color: black;
-    border: 1px solid black;
-    cursor: pointer;
-    transition: background 0.3s;
-}
-
-.create-btn:hover {
-    background: #e6e6e6;
-}
-
 a {
     color: black;
     margin-right: 12px;
